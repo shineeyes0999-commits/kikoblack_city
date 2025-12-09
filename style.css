@@ -1,0 +1,20 @@
+.kiko{
+    color: #f1efef;
+    background-color: green;
+    text-align: center;
+   }
+button{
+    background-color: green;
+}
+table{
+    width:100%;
+    border-collapse: collapse;
+    }
+    iframe{
+        width: 100%;
+    }
+    .sz{
+        background-color: black;
+        color: white;
+        text-align:center ;
+    }
